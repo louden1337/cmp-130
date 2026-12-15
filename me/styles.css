@@ -1,3 +1,5 @@
+/* this is so unorganized im sorry */
+
 h1 {
   font-family: "Inter", sans-serif;
   text-align: right;
@@ -18,7 +20,14 @@ a:hover {
   color: #777777;
 }
 
-ul {
+body ul {
+  list-style-type: square;
+  font-family: "Inter", sans-serif;
+  font-weight: 200;
+  font-size: 30px;
+}
+
+header ul {
   list-style-type: none;
   margin: 0;
   padding: 0;
@@ -26,11 +35,11 @@ ul {
   font-weight: 300;
 }
 
-ul li {
+header ul li {
   float: left;
 }
 
-ul li a {
+header ul li a {
   display: block;
   color: #111111;
   text-align: center;
@@ -67,7 +76,37 @@ header {
     justify-content: space-between;
     gap: 20px;
 }
+.interestsPage {
+    justify-content: center;
+    display: flex;
+    gap: 20px;
+}
+.photosPage {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
+  gap: 30px 10px;
+  max-width: 800px;
+  margin: 0 auto;    
+}
 
+.photosPage figure {
+  margin: 0;
+}
+
+.photosPage img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+}
+
+.photosPage figcaption {
+  font-family: "Inter", sans-serif;
+  font-weight: 300;
+  font-size: 18px;
+  color: #000000;
+  margin-top: 8px;
+}
 footer {
     position: relative;
 
@@ -111,18 +150,6 @@ footer {
 .homepagePhoto {
   width: 40%;
   height: fit-content;
-}
-
-.bulletList_ul {
-  display: block;
-  list-style-type: square;
-  list-style-position: outside;
-  margin-block-start: 1em;
-  margin-block-end: 1em;
-  margin-inline-start: 0px;
-  margin-inline-end: 0px;
-  padding-inline-start: 40px;
-  
 }
 
 .bulletList_li {
@@ -176,5 +203,72 @@ footer {
 }
 
 
+}
+
+.resume {
+    display: table;
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    font-family: "Inter", sans-serif;
+    font-weight: 300;
+    color: #111111;
+}
+
+.row {
+    display: table-row;
+}
+
+.cell {
+    display: table-cell;
+    vertical-align: top;
+    padding: 16px;
+    border-bottom: 1px solid #dddddd;
+    line-height: 1.6;
+}
+
+.label,
+.date {
+    width: 25%;
+    text-align: right;
+}
+
+.label {
+    font-weight: 600;
+}
+
+.date {
+    color: #777777;
+}
+
+.resume h2 {
+    font-size: 1rem;
+    font-weight: 500;
+    margin: 0;
+}
+
+.resume ul {
+    display: block;
+    list-style-type: square;
+    margin: 0;
+    padding-left: 1.2em;
+    font-size: 1rem;
+}
+
+.resume ul li {
+    float: none;
+}
+
+@media only screen and (max-width: 600px) {
+    .cell {
+        padding: 10px 6px;
+        font-size: 0.85rem;
+    }
+
+    .resume ul,
+    .resume h2 {
+        font-size: 0.85rem;
+    }
 }
 
