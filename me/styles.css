@@ -62,6 +62,12 @@ header {
     gap: 20px;
 }
 
+.aboutPage {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
 footer {
     position: relative;
 
@@ -92,16 +98,35 @@ footer {
 .aboutImagesContainer {
     display: flex;
     flex-direction: column;
-    gap: 200px;
+    gap: 20px;
+    width: fit-content;
+    flex-shrink: 0;
+    align-self: flex-start;
 }
 .aboutImages {
-    width: 1000px;
+    width: 500px;
     height: auto;
 }
 
 .homepagePhoto {
   width: 40%;
   height: fit-content;
+}
+
+.bulletList_ul {
+  display: block;
+  list-style-type: square;
+  list-style-position: outside;
+  margin-block-start: 1em;
+  margin-block-end: 1em;
+  margin-inline-start: 0px;
+  margin-inline-end: 0px;
+  padding-inline-start: 40px;
+  
+}
+
+.bulletList_li {
+  display: list-item;
 }
 
 @media only screen and (max-width: 1000px) { /* mobile */
@@ -126,6 +151,10 @@ footer {
     flex-direction: column;
     align-items: center;
 }
+    .aboutPage {
+    flex-direction: row;
+}
+
     .homepagePhoto {
       width: 75%;
       margin-bottom: 100px;
@@ -138,6 +167,14 @@ footer {
       font-size: 200%;
       margin: 0;
 }
+.aboutImages {
+    max-width: 50vh;
+    height: auto;
+}
+.about {
+  font-size: 4vh;
+}
+
 
 }
 
